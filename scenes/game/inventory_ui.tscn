@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://urneyhqr5ejw"]
+
+[ext_resource type="Script" uid="uid://cnjvjfkdaumn1" path="res://scripts/inventory/inventory_ui.gd" id="1_imvhu"]
+[ext_resource type="Texture2D" uid="uid://cit4n5ic13scu" path="res://textures/blocks/dirt.png" id="2_d3jrw"]
+[ext_resource type="Texture2D" uid="uid://ddqrc4bu2efdx" path="res://textures/blocks/grass.png" id="2_hfkin"]
+[ext_resource type="Texture2D" uid="uid://2ty44euh5ang" path="res://textures/blocks/stone.png" id="3_pmsqq"]
+
+[node name="InventoryUI" type="CanvasLayer" unique_id=334610047]
+script = ExtResource("1_imvhu")
+
+[node name="Slot1" type="Panel" parent="." unique_id=799435990]
+offset_left = 837.0
+offset_top = 1003.0
+offset_right = 881.0
+offset_bottom = 1047.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot1" unique_id=2136900180]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 4.0
+offset_right = 40.0
+offset_bottom = 39.0
+texture = ExtResource("2_hfkin")
+
+[node name="Slot2" type="Panel" parent="." unique_id=1510703058]
+offset_left = 883.0
+offset_top = 1003.0
+offset_right = 927.0
+offset_bottom = 1047.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot2" unique_id=2052501079]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 5.0
+offset_right = 40.125
+offset_bottom = 39.0
+texture = ExtResource("3_pmsqq")
+
+[node name="Slot3" type="Panel" parent="." unique_id=1869996925]
+offset_left = 928.0
+offset_top = 1003.0
+offset_right = 972.0
+offset_bottom = 1047.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot3" unique_id=956280690]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 39.0
+offset_bottom = 39.0
+texture = ExtResource("2_d3jrw")

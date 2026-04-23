@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cw1s87jciyqcd"]
+
+[ext_resource type="Texture2D" uid="uid://q08ipekt4o4c" path="res://textures/blocks/TileMap.png" id="1_qd3kh"]
+[ext_resource type="Script" uid="uid://dhcy3by7km1d7" path="res://scripts/world/world.gd" id="1_w1nur"]
+[ext_resource type="PackedScene" uid="uid://cc0jusqpdrwfa" path="res://scenes/game/player.tscn" id="2_g5t8f"]
+[ext_resource type="Script" uid="uid://jmsays0wfl2b" path="res://scripts/world/BlockManager.gd" id="3_d8brc"]
+[ext_resource type="PackedScene" uid="uid://urneyhqr5ejw" path="res://scenes/game/inventory_ui.tscn" id="4_qd3kh"]
+[ext_resource type="Script" uid="uid://bdaw57xayrokw" path="res://scripts/world/WorldGenerator.gd" id="6_q5tta"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w1nur"]
+texture = ExtResource("1_qd3kh")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_q5tta"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_w1nur")
+
+[node name="World" type="Node2D" unique_id=1089667154]
+script = ExtResource("1_w1nur")
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1334534376]
+tile_set = SubResource("TileSet_q5tta")
+format = 2
+layer_0/tile_data = PackedInt32Array(1114112, 0, 0, 1114113, 0, 0, 1114114, 0, 0, 1114115, 0, 0, 1114116, 0, 0, 1114117, 0, 0, 1114118, 0, 0, 1114119, 0, 0, 1114120, 0, 0, 1114121, 0, 0, 1114122, 0, 0, 1114123, 0, 0, 1179660, 131072, 0, 1179661, 131072, 0, 1179662, 131072, 0, 1179663, 131072, 0, 1179664, 65536, 0, 1179665, 65536, 0, 1179666, 65536, 0, 1179667, 65536, 0, 1179668, 65536, 0, 1245204, 65536, 0, 1245205, 65536, 0, 1245206, 65536, 0, 1245207, 65536, 0, 1245208, 65536, 0, 1245209, 65536, 0, 1245210, 65536, 0, 1179674, 131072, 0, 1179675, 131072, 0, 1179676, 131072, 0, 1179677, 131072, 0, 1245213, 65536, 0, 1245212, 65536, 0, 1245211, 65536, 0, 1245203, 65536, 0, 1245202, 65536, 0, 1245201, 65536, 0, 1245200, 65536, 0, 1245199, 65536, 0, 1245198, 65536, 0, 1245197, 65536, 0, 1245196, 65536, 0, 1245195, 65536, 0, 1245194, 65536, 0, 1245193, 65536, 0, 1245192, 65536, 0, 1245191, 65536, 0, 1245190, 65536, 0, 1245189, 65536, 0, 1245188, 65536, 0, 1245187, 65536, 0, 1245186, 65536, 0, 1245185, 65536, 0, 1179649, 131072, 0, 1179648, 131072, 0, 1245184, 65536, 0, 1179650, 131072, 0, 1179651, 131072, 0, 1179652, 131072, 0, 1179653, 131072, 0, 1179656, 131072, 0, 1179657, 131072, 0, 1179658, 131072, 0, 1179659, 131072, 0, 1114124, 0, 0, 1114125, 0, 0, 1114126, 0, 0, 1114127, 0, 0, 1114128, 131072, 0, 1114129, 65536, 0, 1114130, 65536, 0, 1114131, 65536, 0, 1114132, 65536, 0, 1114133, 65536, 0, 1179669, 65536, 0, 1179670, 65536, 0, 1114134, 131072, 0, 1114135, 0, 0, 1179671, 131072, 0, 1179672, 131072, 0, 1114136, 0, 0, 1114137, 0, 0, 1179673, 131072, 0, 1114138, 0, 0, 1114139, 0, 0, 1114140, 0, 0, 1114141, 0, 0, 1048592, 0, 0, 1048593, 131072, 0, 983057, 0, 0, 983058, 131072, 0, 917522, 0, 0, 917523, 0, 0, 983060, 0, 0, 983061, 0, 0, 1048597, 131072, 0, 1048598, 0, 0, 1048596, 131072, 0, 1048595, 65536, 0, 1048594, 65536, 0, 983059, 131072, 0, 786440, 0, 0, 851976, 0, 0, 917512, 0, 0, 786454, 0, 0, 786455, 0, 0, 786456, 0, 0, 786457, 0, 0, 786458, 0, 0, 786459, 0, 0, 786460, 0, 0, 786461, 0, 0, 720925, 0, 0, 720924, 0, 0, 720923, 0, 0, 1179654, 131072, 0, 1179655, 131072, 0)
+
+[node name="Player" parent="." unique_id=371417798 instance=ExtResource("2_g5t8f")]
+position = Vector2(51, 229)
+
+[node name="BlockManager" type="Node" parent="." unique_id=1636524814 node_paths=PackedStringArray("tilemap")]
+script = ExtResource("3_d8brc")
+tilemap = NodePath("../TileMap")
+
+[node name="InventoryUI" parent="." unique_id=818493957 instance=ExtResource("4_qd3kh")]
+
+[node name="WorldGenerator" type="Node" parent="." unique_id=1965298380]
+script = ExtResource("6_q5tta")

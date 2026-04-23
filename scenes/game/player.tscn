@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cc0jusqpdrwfa"]
+
+[ext_resource type="Script" uid="uid://bopabndhkkmyk" path="res://scripts/player/player.gd" id="1_dd427"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_6w7gq"]
+load_path = "res://.godot/imported/dirt.png-0782c6024ceb496e19a2208f06d4c0de.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dd427"]
+size = Vector2(16, 16)
+
+[node name="Player" type="CharacterBody2D" unique_id=371417798]
+script = ExtResource("1_dd427")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1648585969]
+texture = SubResource("CompressedTexture2D_6w7gq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=28101980]
+shape = SubResource("RectangleShape2D_dd427")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1736891978]
+zoom = Vector2(2, 2)
