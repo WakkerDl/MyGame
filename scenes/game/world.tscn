@@ -15,13 +15,39 @@ texture = ExtResource("1_qd3kh")
 1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 2:0/0 = 0
 2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+0:1/0 = 0
+0:1/0/physics_layer_1/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_1/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_1/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSet" id="TileSet_q5tta"]
 physics_layer_0/collision_layer = 1
+physics_layer_1/collision_layer = 0
 sources/0 = SubResource("TileSetAtlasSource_w1nur")
+
+[sub_resource type="Environment" id="Environment_q5tta"]
+background_mode = 2
+ambient_light_color = Color(0.78431374, 0.8, 0.15686275, 1)
 
 [node name="World" type="Node2D" unique_id=1089667154]
 script = ExtResource("1_w1nur")
+
+[node name="Sky" type="ColorRect" parent="." unique_id=296347599]
+offset_right = 6256.0
+offset_bottom = 2106.0
+color = Color(0.09019608, 0.9411765, 0.96862745, 1)
+
+[node name="Darkness" type="CanvasModulate" parent="." unique_id=969900898]
+color = Color(0.29411766, 0.29411766, 0.6431373, 1)
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1334534376]
 tile_set = SubResource("TileSet_q5tta")
@@ -39,3 +65,6 @@ tilemap = NodePath("../TileMap")
 
 [node name="WorldGenerator" type="Node" parent="." unique_id=1965298380]
 script = ExtResource("6_q5tta")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=470764419]
+environment = SubResource("Environment_q5tta")

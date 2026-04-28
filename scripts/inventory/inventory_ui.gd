@@ -1,9 +1,9 @@
 extends CanvasLayer
 
 var current_slot = 0
-var blocks = [0, 1, 2]
+var blocks = [0, 1, 2, 3]
 
-@onready var slots = [$Slot1, $Slot2, $Slot3]
+@onready var slots = [$Slot1, $Slot2, $Slot3, $Slot4]
 
 func _ready():
 	update_selection()
@@ -24,12 +24,15 @@ func _input(event):
 	if event.is_action_pressed("slot3"):
 		current_slot = 2
 		update_selection()
+	if event.is_action_pressed("slot4"):
+		current_slot = 3
+		update_selection()
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_WHEEL_UP and event.pressed:
-			current_slot = (current_slot - 1 + 3) % 3
+			current_slot = (current_slot - 1 + 4) % 4
 			update_selection()
 		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN and event.pressed:
-			current_slot = (current_slot + 1) % 3
+			current_slot = (current_slot + 1) % 4
 			update_selection()
 
 func update_selection():

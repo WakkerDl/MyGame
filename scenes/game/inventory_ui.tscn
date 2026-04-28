@@ -4,48 +4,141 @@
 [ext_resource type="Texture2D" uid="uid://cit4n5ic13scu" path="res://textures/blocks/dirt.png" id="2_d3jrw"]
 [ext_resource type="Texture2D" uid="uid://ddqrc4bu2efdx" path="res://textures/blocks/grass.png" id="2_hfkin"]
 [ext_resource type="Texture2D" uid="uid://2ty44euh5ang" path="res://textures/blocks/stone.png" id="3_pmsqq"]
+[ext_resource type="Texture2D" uid="uid://bud0dstvxdl87" path="res://textures/blocks/lamp.png" id="5_pmsqq"]
 
 [node name="InventoryUI" type="CanvasLayer" unique_id=334610047]
 script = ExtResource("1_imvhu")
 
 [node name="Slot1" type="Panel" parent="." unique_id=799435990]
-offset_left = 837.0
-offset_top = 1003.0
-offset_right = 881.0
-offset_bottom = 1047.0
+offset_left = 832.0
+offset_top = 861.0
+offset_right = 876.0
+offset_bottom = 905.0
 
 [node name="TextureRect" type="TextureRect" parent="Slot1" unique_id=2136900180]
 layout_mode = 0
-offset_left = 5.0
+offset_left = 4.0
 offset_top = 4.0
 offset_right = 40.0
-offset_bottom = 39.0
+offset_bottom = 41.0
 texture = ExtResource("2_hfkin")
 
 [node name="Slot2" type="Panel" parent="." unique_id=1510703058]
-offset_left = 883.0
-offset_top = 1003.0
-offset_right = 927.0
-offset_bottom = 1047.0
+offset_left = 878.0
+offset_top = 861.0
+offset_right = 922.0
+offset_bottom = 905.0
 
 [node name="TextureRect" type="TextureRect" parent="Slot2" unique_id=2052501079]
 layout_mode = 0
 offset_left = 4.0
-offset_top = 5.0
-offset_right = 40.125
-offset_bottom = 39.0
+offset_top = 4.0
+offset_right = 41.0
+offset_bottom = 41.0
 texture = ExtResource("3_pmsqq")
 
 [node name="Slot3" type="Panel" parent="." unique_id=1869996925]
-offset_left = 928.0
-offset_top = 1003.0
-offset_right = 972.0
-offset_bottom = 1047.0
+offset_left = 923.0
+offset_top = 861.0
+offset_right = 967.0
+offset_bottom = 905.0
 
 [node name="TextureRect" type="TextureRect" parent="Slot3" unique_id=956280690]
 layout_mode = 0
 offset_left = 4.0
 offset_top = 4.0
-offset_right = 39.0
-offset_bottom = 39.0
+offset_right = 40.0
+offset_bottom = 40.0
 texture = ExtResource("2_d3jrw")
+
+[node name="Slot4" type="Panel" parent="." unique_id=665716725]
+offset_left = 968.0
+offset_top = 861.0
+offset_right = 1012.0
+offset_bottom = 905.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot4" unique_id=2006709930]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 40.0
+offset_bottom = 39.0
+texture = ExtResource("5_pmsqq")
+
+[node name="Slot5" type="Panel" parent="." unique_id=2063499814]
+offset_left = 1013.0
+offset_top = 861.0
+offset_right = 1057.0
+offset_bottom = 905.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot5" unique_id=872157218]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 40.0
+offset_bottom = 39.0
+
+[node name="Slot6" type="Panel" parent="." unique_id=1811470594]
+offset_left = 1058.0
+offset_top = 861.0
+offset_right = 1102.0
+offset_bottom = 905.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot6" unique_id=1861070119]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 40.0
+offset_bottom = 39.0
+
+[node name="Slot7" type="Panel" parent="." unique_id=1685946410]
+offset_left = 1103.0
+offset_top = 861.0
+offset_right = 1147.0
+offset_bottom = 905.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot7" unique_id=1940767652]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 40.0
+offset_bottom = 39.0
+
+[node name="Slot8" type="Panel" parent="." unique_id=1617852212]
+offset_left = 1148.0
+offset_top = 861.0
+offset_right = 1192.0
+offset_bottom = 905.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot8" unique_id=1577646698]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 40.0
+offset_bottom = 39.0
+
+[node name="Slot9" type="Panel" parent="." unique_id=1091825295]
+offset_left = 1193.0
+offset_top = 861.0
+offset_right = 1237.0
+offset_bottom = 905.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot9" unique_id=221833571]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 40.0
+offset_bottom = 39.0
+
+[node name="Slot10" type="Panel" parent="." unique_id=949310501]
+offset_left = 1238.0
+offset_top = 861.0
+offset_right = 1282.0
+offset_bottom = 905.0
+
+[node name="TextureRect" type="TextureRect" parent="Slot10" unique_id=685978557]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 3.0
+offset_right = 40.0
+offset_bottom = 39.0
